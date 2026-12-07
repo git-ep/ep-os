@@ -45,6 +45,7 @@ modules:
   - type: dnf
     install:
       packages:
+        - podman-compose
         - sqm-scripts
         - nushell
         - mpv-mpris
