@@ -173,7 +173,6 @@ modules:
   - type: script
     scripts:
       - ntfy.sh
-      - install-awscli.sh
     snippets:
       # Install application title bar plasmoid
       - "wget https://github.com/antroids/application-title-bar/releases/latest/download/application-title-bar.plasmoid -O /tmp/application-title-bar.plasmoid"
