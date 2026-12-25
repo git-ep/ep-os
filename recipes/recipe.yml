@@ -87,7 +87,6 @@ modules:
         - virt-viewer
         - syncthing
         - git
-        - papirus-icon-theme
         - sysstat
         - lm_sensors
         - keepassxc
@@ -174,6 +173,9 @@ modules:
     scripts:
       - ntfy.sh
     snippets:
+      # Install papirus-icon-theme
+      - wget -qO- https://git.io/papirus-folders-install | sh
+
       # Install application title bar plasmoid
       - "wget https://github.com/antroids/application-title-bar/releases/latest/download/application-title-bar.plasmoid -O /tmp/application-title-bar.plasmoid"
       - "kpackagetool6 -t Plasma/Applet -g -i /tmp/application-title-bar.plasmoid"
